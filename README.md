@@ -1,6 +1,6 @@
 # Learning English
 
-English learning pages for CEFR levels A1–C2, built for Turkish speakers.
+English learning pages for CEFR levels A1–C2.
 
 ## English grammar
 
